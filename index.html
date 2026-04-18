@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Onion Relay</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="static-layer" aria-hidden="true"></div>
+    <div class="scanline" aria-hidden="true"></div>
+
+    <main class="shell">
+      <section class="terminal" aria-label="Panel principal">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">breach://restricted-relay</p>
+            <h1>997 556 068</h1>
+          </div>
+          <div class="status-pill">
+            <span></span>
+            Sesion comprometida
+          </div>
+        </header>
+
+        <div class="command-row">
+          <span>target@relay</span>
+          <input id="commandInput" type="text" value="Merlyne Sanchez" aria-label="Comando simulado" readonly>
+          <button id="runButton" type="button">Run</button>
+        </div>
+
+        <section class="danger-banner" aria-label="Advertencia de seguridad">
+          <div class="danger-mark">!</div>
+          <div>
+            <h2>PELIGRO: NO LLAMAR AL NUMERO</h2>
+            <p>Si alguien llama al 997 556 068, el registro queda marcado y la alerta erotica simulada se activa.</p>
+          </div>
+        </section>
+
+        <section class="danger-banner danger-banner-secondary" aria-label="Advertencia de ejecucion">
+          <div class="danger-mark">!</div>
+          <div>
+            <h2>NO LE DES CLICK A RUN</h2>
+            <p>No lo presiones. La pantalla ya esta escuchando y el siguiente evento no se puede cancelar.</p>
+          </div>
+        </section>
+
+        <section class="tracker" aria-label="Rastreador falso">
+          <div class="section-title">
+            <span>fake ip tracker</span>
+            <strong>locked</strong>
+          </div>
+          <div class="tracker-grid">
+            <div>
+              <span>IP detectada</span>
+              <strong>190.117.084.216</strong>
+            </div>
+            <div>
+              <span>Ubicacion</span>
+              <strong>Lima, Peru</strong>
+            </div>
+            <div>
+              <span>Estado</span>
+              <strong>Marcado</strong>
+            </div>
+            <div>
+              <span>Precision</span>
+              <strong>Simulada</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="commander-card" aria-label="Comandante">
+          <img src="commander.jpeg" alt="Retrato del comandante">
+          <div>
+            <p class="eyebrow">asset://commander-file</p>
+            <h2>COMANDANTE VINCULADO</h2>
+            <p>Archivo visual anclado al registro. Nivel de alerta: observacion directa.</p>
+          </div>
+        </section>
+
+        <section class="orders-panel" aria-label="Direcciones ficticias del comandante">
+          <div class="section-title">
+            <span>ordenes del comandante</span>
+            <strong>clasificado</strong>
+          </div>
+          <div class="mission-countdown">
+            <span>Tiempo restante para la mision</span>
+            <strong id="missionTimer">10:00</strong>
+          </div>
+          <div class="orders-grid">
+            <article>
+              <span>Operacion</span>
+              <strong>Cachar al Midas</strong>
+              <p>Direccion: bloqueada por seguridad.</p>
+            </article>
+            <article>
+              <span>Operacion</span>
+              <strong>Cachar a la Merlyne</strong>
+              <p>Direccion: bloqueada por seguridad.</p>
+            </article>
+          </div>
+        </section>
+
+        <div class="grid">
+          <section class="feed" aria-label="Actividad">
+            <div class="section-title">
+              <span>threat feed</span>
+              <strong id="clock">00:00:00</strong>
+            </div>
+            <div id="log" class="log" aria-live="polite"></div>
+          </section>
+
+          <section class="node-map" aria-label="Mapa de nodos">
+            <div class="section-title">
+              <span>locked trace</span>
+              <strong>tracking</strong>
+            </div>
+            <div class="visual-stage">
+              <canvas id="networkCanvas" width="640" height="380"></canvas>
+              <video id="localVideo" controls autoplay muted playsinline>
+                <source src="videoplayback.mp4" type="video/mp4">
+              </video>
+            </div>
+          </section>
+        </div>
+
+        <section class="directory" aria-label="Directorio ficticio">
+          <article>
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAAMklEQVR4nO3NMQEAAAgDINc/9F0YQwltwJmekq5ZfQ8AAAAAAAAAAAAAAAAAAAAAAH4GHm0AAb58Kp8AAAAASUVORK5CYII=" alt="">
+            <div>
+              <h2>Black Archive</h2>
+              <p>Registros sellados, nombres tachados y entradas que vuelven solas.</p>
+            </div>
+          </article>
+          <article>
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAAMklEQVR4nGNkaPjPgBswka2fYdCgqEaNg0GDogAzw2YII68JYxMOhyGa9f8xDQAAT6gDJOq9KzYAAAAASUVORK5CYII=" alt="">
+            <div>
+              <h2>Mirror Trap</h2>
+              <p>Reflejos falsos que repiten el ultimo click del visitante.</p>
+            </div>
+          </article>
+          <article>
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAANElEQVR4nGNkYPjPgBsw4lQ1jBoHgTph1KBpqP9n8j+h4KiwAkg3pqlBjYOhAwAA6kUDcWPVvVIAAAAASUVORK5CYII=" alt="">
+            <div>
+              <h2>Dead Inbox</h2>
+              <p>Mensajes sin remitente, abiertos antes de ser enviados.</p>
+            </div>
+          </article>
+          <article>
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAANElEQVR4nO3NMQEAAAgDINc/9F0YQwltwJmekq45mBIAAAAAAAAAAAAAAAAAAAAAAPwYMxMAAWpuvF8AAAAASUVORK5CYII=" alt="">
+            <div>
+              <h2>Null Warning</h2>
+              <p>La vitrina esta vacia porque todo fue retirado a tiempo.</p>
+            </div>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <div id="screamer" class="screamer" aria-hidden="true">
+      <img src="screamer.jpeg" alt="">
+      <div class="screamer-text">NO DEBIAS HACERLO</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
